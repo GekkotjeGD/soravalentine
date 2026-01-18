@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I love you too twin</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="main">
+            <p class="valentine">♡ Yaayyy good choice!!! ♡</p>
+        </div>
+        <div class="image">
+            <img src="bearhug.gif" alt="bear hugging and loving other bear gif" class="bearimg" width="340">
+        </div>
+        <div class="buttons">
+            <button onclick="createHeart()">
+                Click for love ❤️
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function createHeart() {
+            for (let i = 0; i < 5; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.className = 'heart';
+                    heart.textContent = '❤️';
+                    heart.style.left = Math.random() * 100 + '%';
+                    heart.style.top = '0';
+          
+                    document.body.appendChild(heart);
+          
+                    setTimeout(() => {
+                        heart.remove();
+                    }, 3000);
+                    }, i * 100);
+                }
+                }
+    </script>
+</body>
+</html>
